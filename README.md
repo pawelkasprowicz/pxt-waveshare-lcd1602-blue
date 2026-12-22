@@ -3,6 +3,13 @@
 Simple MakeCode extension for Waveshare LCD1602
 I2C Module v2.0 Blue with SN3193 LED controller.
 
+## Module overview
+
+Front and rear view of the Waveshare LCD1602 I2C
+Module v2.0 Blue.
+
+![Waveshare LCD1602 I2C Module v2.0 Blue](<Moduł LCD1602 I2C – widok przód i tył.png>)
+
 ## Features
 
 - Automatic initialization
@@ -11,15 +18,20 @@ I2C Module v2.0 Blue with SN3193 LED controller.
 - Clear display or selected row
 - Backlight brightness 0-100%
 - Backlight on/off
+- Continuous backlight without pulsation
 - English and Polish blocks
 - No additional configuration required
 
 ## Default settings
 
-- LCD I2C address: 0x3E (62)
-- LED I2C address: 0x6B (107)
-- Default brightness: 50%
-- Continuous backlight mode
+| Parameter | Default value |
+|-----------|---------------|
+| LCD I2C address | 0x3E (62) |
+| LED I2C address | 0x6B (107) |
+| LED controller | SN3193 |
+| Brightness | 50% |
+| Backlight mode | Continuous |
+| Initialization | Automatic |
 
 ## Connections
 
@@ -30,18 +42,37 @@ I2C Module v2.0 Blue with SN3193 LED controller.
 | VCC     | 3V        |
 | GND     | GND       |
 
-## Example
+## Available functions
+
+- Show text
+- Show number
+- Clear display
+- Clear selected row
+- Set backlight brightness
+- Turn backlight on or off
+
+## Example - JavaScript
 
     lcd1602Blue.showText("Hello!", 1, 1)
     lcd1602Blue.showNumber(123, 1, 2)
+    lcd1602Blue.setBrightness(50)
+
+## Example - Python
+
+    lcd1602Blue.show_text("Hello!", 1, 1)
+    lcd1602Blue.show_number(123, 1, 2)
+    lcd1602Blue.set_brightness(50)
 
 Columns: 1-16
+
 Rows: 1-2
+
+Brightness: 0-100%
 
 ## Supported hardware
 
-Waveshare LCD1602 I2C Module v2.0 Blue
-BBC micro:bit V2
+- Waveshare LCD1602 I2C Module v2.0 Blue
+- BBC micro:bit V2
 
 ## License
 
@@ -50,28 +81,3 @@ MIT
 ## Supported targets
 
 * for PXT/microbit
-
-
-> Otwórz tę stronę na [https://pawelkasprowicz.github.io/pxt-waveshare-lcd1602-blue/](https://pawelkasprowicz.github.io/pxt-waveshare-lcd1602-blue/)
-
-## Użyj jako rozszerzenia
-
-To repozytorium można dodać jako **rozszerzenie** w MakeCode.
-
-* otwórz [https://makecode.microbit.org/](https://makecode.microbit.org/)
-* kliknij na **Nowy Projekt**
-* kliknij **Rozszerzenia** w menu oznaczonym kołem zębatym
-* szukaj **https://github.com/pawelkasprowicz/pxt-waveshare-lcd1602-blue** i importuj
-
-## Edytuj ten projekt
-
-Aby edytować to repozytorium w MakeCode.
-
-* otwórz [https://makecode.microbit.org/](https://makecode.microbit.org/)
-* kliknij **Importuj**, a następnie **Importuj URL**
-* wklej **https://github.com/pawelkasprowicz/pxt-waveshare-lcd1602-blue** i kliknij importuj
-
-#### Metadane (używane do wyszukiwania, renderowania)
-
-* for PXT/microbit
-<script src="https://makecode.com/gh-pages-embed.js"></script><script>makeCodeRender("{{ site.makecode.home_url }}", "{{ site.github.owner_name }}/{{ site.github.repository_name }}");</script>
