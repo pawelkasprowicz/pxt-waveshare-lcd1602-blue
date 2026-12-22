@@ -1,0 +1,28 @@
+{
+    "name": "pxt-waveshare-lcd1602-blue",
+    "version": "0.0.1",
+    "description": "Simple Waveshare LCD1602 I2C v2.0 Blue display driver for micro:bit",
+    "license": "MIT",
+    "dependencies": {
+        "core": "*",
+        "microphone": "*"
+    },
+    "files": [
+        "README.md",
+        "lcd1602.ts",
+        "main.ts",
+        "test.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "public": true,
+    "targetVersions": {
+        "target": "9.0.13",
+        "targetId": "microbit"
+    },
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "tsprj"
+}
