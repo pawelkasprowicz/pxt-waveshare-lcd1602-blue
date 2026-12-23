@@ -4,14 +4,12 @@
     "description": "Simple Waveshare LCD1602 I2C v2.0 Blue display driver for micro:bit",
     "license": "MIT",
     "dependencies": {
-        "core": "*",
-        "microphone": "*"
+        "core": "*"
     },
     "files": [
         "README.md",
         "lcd1602.ts",
-        "main.ts",
-        "test.ts"
+        "main.ts"
     ],
     "testFiles": [
         "test.ts"
